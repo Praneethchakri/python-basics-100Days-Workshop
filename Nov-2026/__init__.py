@@ -6,3 +6,5 @@ eg as below
 '''
 print(name[-14])
 print(name[len(name)-14])
+
+
