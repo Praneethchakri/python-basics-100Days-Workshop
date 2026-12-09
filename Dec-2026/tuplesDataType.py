@@ -1,4 +1,8 @@
+
 # tuples are ordered and immutable
+# tuples are faster than list as its immutable. and Python optimized the tuples.
+# tuple Unpacking
+# tuple methods count(),index()
 
 _tuples_ = (3,2,3,)
 print(_tuples_)
