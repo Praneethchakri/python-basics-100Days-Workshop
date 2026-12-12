@@ -19,7 +19,7 @@ print(_tuple_single_)
 
 _tuple_upack_ = (1, 4, 6 ,8, 10)
 a,b,c,d,e = _tuple_upack_ # assigning the elements from tuple to variables by unpacking.
-
+print(type(_tuple_upack_))
 print(a,b,c,d,e)
 
 # major tuple methods in python, i.e : count(), index()
