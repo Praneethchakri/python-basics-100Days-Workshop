@@ -60,3 +60,6 @@ FROM employee m
 LEFT JOIN employee e
     ON m.employee_id = e.manager_id;
 --WHERE e.employee_id IS NULL;
+
+
+
