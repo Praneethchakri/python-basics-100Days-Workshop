@@ -1,5 +1,5 @@
 # dictionary is a data type which is stored in key value format,
-# dictionary will maintin insertion order from 3.7 python version, befor that its not gurenteed
+# dictionary will maintain insertion order from 3.7 python version, befor that its not gurenteed
 #
 
 users = (
