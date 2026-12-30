@@ -8,6 +8,6 @@ class StudentMain:
 
     ws = WorkingStudent("Praneethchakravarthi","Germany",70)
     print(ws)
-    print(ws.workingStdSalary())
-    print(sp.workingStdSalary()) # child class method cannot be accessed by Parent class object ref. but in  vice versa
+    print(ws.workingStdSalary)# By annotating the method with @property Annotation.
+    # print(sp.workingStdSalary()) # child class method cannot be accessed by Parent class object ref. but in  vice versa
 
